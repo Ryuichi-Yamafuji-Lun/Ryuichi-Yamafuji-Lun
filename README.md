@@ -16,9 +16,7 @@
   <sub>🟢 Open to connect &nbsp;·&nbsp; 🎓 M.S. CS @ USC, Dec 2026 &nbsp;·&nbsp; 💼 Incoming SWE @ Capital One, Feb 2027 &nbsp;·&nbsp; U.S. Permanent Resident</sub>
 </p>
 
-I'm a software engineer finishing my M.S. in Computer Science at USC, and in February 2027 I'm joining Capital One as a software engineer in Richmond, VA. I build AI agents and the backend systems around them. This summer at Rakuten in Tokyo, I built LLM cost monitoring on self-hosted Claude Managed Agents and rolled out AI code review to every pull request in my team's CI pipeline. Before that, I spent two and a half years on concurrency control for main-memory databases at Keio.
-
-> **📍 At NeurIPS in Paris?** I'm presenting **MIRROR** at the FLMSec workshop poster session on **Sunday, December 13**. Come by and say hi. [Read the paper](https://arxiv.org/abs/2610.02349)
+I finished my M.S. in Computer Science at USC in December 2026, and in February 2027 I'm joining Capital One as a software engineer in Richmond, VA. I build AI agents and the backend systems around them. This summer at Rakuten in Tokyo, I built LLM cost monitoring on self-hosted Claude Managed Agents and rolled out AI code review to every pull request in my team's CI pipeline. Before that, I spent two and a half years on concurrency control for main-memory databases at Keio.
 
 ## 💬 Let's talk
 
@@ -48,7 +46,7 @@ I'm always happy to trade notes. If any of these overlap with what you're workin
 #### [MIRROR](https://arxiv.org/abs/2610.02349)
 Multipath quorum integrity for LLM multi-agent communication. Each message travels over several independent routes and is accepted only when a majority agree, with no extra LLM calls. Evaluated on AutoGen and CAMEL.
 
-<sub>First author, led a 4-person team · FLMSec Workshop @ NeurIPS 2026 · [Paper](https://arxiv.org/abs/2610.02349) · [Code](https://github.com/highphysicist/MIRROR-defense-for-aitm-mas)</sub>
+<sub>First author, led a 4-person team · FLMSec Workshop @ NeurIPS 2026 · Poster presented in Paris · [Paper](https://arxiv.org/abs/2610.02349) · [Code](https://github.com/highphysicist/MIRROR-defense-for-aitm-mas)</sub>
 
 </td>
     <td width="50%" valign="top">
